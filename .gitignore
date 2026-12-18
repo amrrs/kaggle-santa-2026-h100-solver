@@ -1,0 +1,7 @@
+.kaggle/
+kaggle.json
+credentials.json
+access_token
+.env
+*.env
+/tmp/
